@@ -1,0 +1,23 @@
+function Initialize_LED(LED_Controller,LED_Terminal)
+writeline(LED_Controller,"ATF",LED_Terminal.IP_LED,3333);
+ACK_LED(LED_Controller,3);
+writeline(LED_Controller,"ATI",LED_Terminal.IP_LED,3333);
+ACK_LED(LED_Controller,1);
+writeline(LED_Controller,"ATE",LED_Terminal.IP_LED,3333);
+ACK_LED(LED_Controller,1);
+writeline(LED_Controller,"ATH"+LED_Terminal.Head_LED,LED_Terminal.IP_LED,3333);
+ACK_LED(LED_Controller,1);
+writeline(LED_Controller,"ATP"+num2str(LED_Terminal.Period_LED),LED_Terminal.IP_LED,3333);
+ACK_LED(LED_Controller,1);
+writeline(LED_Controller,"ATZ"+num2str(LED_Terminal.DC_LED),LED_Terminal.IP_LED,3333);
+ACK_LED(LED_Controller,1);
+writeline(LED_Controller,"ATJ"+num2str(LED_Terminal.AC_LED),LED_Terminal.IP_LED,3333);
+ACK_LED(LED_Controller,1);
+writeline(LED_Controller,"ATL"+num2str(LED_Terminal.Rec_Length),LED_Terminal.IP_LED,3333);
+ACK_LED(LED_Controller,1);
+writeline(LED_Controller,"ATW0",LED_Terminal.IP_LED,3333);
+ACK_LED(LED_Controller,1);
+writeline(LED_Controller,"ATC",LED_Terminal.IP_LED,3333);
+ACK_LED(LED_Controller,1);
+writeline(LED_Controller,"ATc",LED_Terminal.IP_LED,3333);
+ACK_LED(LED_Controller,1);
